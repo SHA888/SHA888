@@ -6,7 +6,7 @@
   
 I'm an intensivist/anesthesiologist from Bali, Indonesia 🏝️ 
 
-MY PROJECTS (mostly for fun and experimentation)
+MY SIDE PROJECTS (mostly for fun and experimentation)
 - 🗺️ [MedOverflow](https://github.com/SHA888/medoverflow) - A credential-gated, durable Q&A corpus for clinician-engineer hybrids (Rust/Python/TypeScript)
 - 🦠 [Septicomics](https://github.com/SHA888/septicomics) - Federated Sepsis Multi-Omics Knowledge Portal (Rust/Python/TypeScript)
 - 🔢 [Critical Care Score](https://github.com/SHA888/critical-care-scores) - Critical Care Scores (Python/TypeScript)
