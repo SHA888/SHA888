@@ -6,7 +6,14 @@
   
 I'm an intensivist/anesthesiologist from Bali, Indonesia 🏝️ 
 
-MY SIDE PROJECTS (mostly for fun and experimentation)
+ABOUT ME
+- 💡 Sharing, teaching, and discussing about clinical informatics, systems programming, and applying computation to medicine and traditional knowledge
+- 🏠 Intensivist at RSUP Ngoerah · Doctoral candidate at Universitas Udayana · Based in Bali, Indonesia
+- 👓 After work, I study formal methods, biomarker ML, and Balinese lontar manuscript digitization
+- 💪 Actively contributing to the Rust ecosystem and open-source clinical/bioinformatics tooling
+- ⚡ Fun fact: I debug ventilators and borrow checkers in the same shift
+
+MY (GROWING and UNMAINTAINED 😆) SIDE PROJECTS (mostly for fun and experimentation)
 - 🗺️ [MedOverflow](https://github.com/SHA888/medoverflow) - A credential-gated, durable Q&A corpus for clinician-engineer hybrids (Rust/Python/TypeScript)
 - 🦠 [Septicomics](https://github.com/SHA888/septicomics) - Federated Sepsis Multi-Omics Knowledge Portal (Rust/Python/TypeScript)
 - 🔢 [Critical Care Score](https://github.com/SHA888/critical-care-scores) - Critical Care Scores (Python/TypeScript)
@@ -31,13 +38,6 @@ MY SIDE PROJECTS (mostly for fun and experimentation)
 - 📈 [awald](https://github.com/awald-app/awald) — Open-source statistical computing desktop (Tauri 2 / SvelteKit / pyo3 / Polars)
 - 🕸️ [kawat](https://github.com/SHA888/kawat) — Rust reimplementation of trafilatura web content extraction
 - 🐟 [teri](https://github.com/SHA888/teri) - Rust-native Swarm Intelligence Prediction Engine (Rust)
-
-ABOUT ME
-- 💡 Sharing, teaching, and discussing about clinical informatics, systems programming, and applying computation to medicine and traditional knowledge
-- 🏠 Intensivist at RSUP Ngoerah · Doctoral candidate at Universitas Udayana · Based in Bali, Indonesia
-- 👓 After work, I study formal methods, biomarker ML, and Balinese lontar manuscript digitization
-- 💪 Actively contributing to the Rust ecosystem and open-source clinical/bioinformatics tooling
-- ⚡ Fun fact: I debug ventilators and borrow checkers in the same shift
 
 <div align='center'>
 <p align="center">
