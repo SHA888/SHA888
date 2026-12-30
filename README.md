@@ -1,10 +1,10 @@
-<div align='center'>
+# Kresna Sucandra
 
-  # Hi there 👋 I'm Kresna 👨‍💻
-  
-</div>
-  
-I'm an intensivist/anesthesiologist from Bali, Indonesia 🏝️ 
+Critical care physician and technology builder · Based in Bali, Indonesia.
+
+**Explore boldly. Understand deeply. Create with purpose.**
+
+[Selected work and personal website](https://kresnasucandra.com/)
 
 ABOUT ME
 - 💡 Sharing, teaching, and discussing about clinical informatics, systems programming, and applying computation to medicine and traditional knowledge
